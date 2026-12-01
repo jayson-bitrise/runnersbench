@@ -19,8 +19,6 @@ on:
         description: Re-run runners that already have results for the current benchmark version
         type: boolean
         default: false
-  schedule:
-    - cron: "17 6 * * 1"
 
 permissions:
   contents: read
